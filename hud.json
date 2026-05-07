@@ -1,0 +1,20 @@
+{
+  "visible": true,
+  "theme": {
+    "primary": "#1a1a1a",
+    "accent": "#ff4444",
+    "text": "#ffffff",
+    "subtext": "#aaaaaa"
+  },
+  "elements": {
+    "cash": {
+      "visible": true
+    },
+    "health": {
+      "visible": true
+    },
+    "stamina": {
+      "visible": true
+    }
+  }
+}
